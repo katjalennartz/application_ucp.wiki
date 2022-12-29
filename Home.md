@@ -7,7 +7,6 @@ Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckb
 **version: 1.0** 
 
 **geplante Features:** Automatische Listen - evt. als Add On Plugin
-<img width="370" alt="Steckbrief Einstellungen ACP" src="https://user-images.githubusercontent.com/47885564/209964447-29b0b464-ffc2-4443-9686-048e72bc6831.png">
 
 **RPG Steckbriefsystem für MyBB.**
 * Erstellen von Steckbrieffeldern im ACP
@@ -38,6 +37,9 @@ Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckb
 * Antworttext WoB 
 * Antworttext WoB Inhalt
 * Sollen Felder durchsuchbar sein (Mitgliederliste)
+
+<img width="370" alt="Steckbrief Einstellungen ACP" src="https://user-images.githubusercontent.com/47885564/209964447-29b0b464-ffc2-4443-9686-048e72bc6831.png">
+
 
 ## **Templates**
 * application_ucp_index
