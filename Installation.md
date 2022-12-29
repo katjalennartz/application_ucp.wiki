@@ -8,9 +8,8 @@
 		
 Je nach Einstellungen, die ihr getroffen habt, müsst ihr die Felder selbst einbauen, oder sie werden ausgegeben. Die Variablen dafür findet ihr in der Übersicht (Steckbrief Einstellungen)
 
-# Memberlist.php Anpassen
-
-# **Mitgliederliste bearbeiten für Durchsuchbarkeit.**        
+# Memberlist.php anpassen für Durchsuchbarkeit
+  
 ich empfehle einfach die patches zu importieren             
 ansonsten		          
 suche:            
