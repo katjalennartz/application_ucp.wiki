@@ -1,1 +1,67 @@
-Welcome to the application_ucp wiki!
+Hier findet ihr einige Erklärungen und auch die Beschreibung für komplexere Änderungen/Anpassungen :) 
+
+
+# Beschreibung
+Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckbrief anzulegen. Diese werden in einem gesonderten Bereich im UCP angezeigt und können hier bearbeitet werden. Das Mitglied kann den Steckbrief bearbeiten und speichern und schließlich als fertig markieren und einreichen. Es wird automatisch ein Thread in der Steckbriefarea erstellt.       
+
+**version: 1.0** 
+
+**geplante Features:** Automatische Listen - evt. als Add On Plugin
+
+**RPG Steckbriefsystem für MyBB.**
+* Erstellen von Steckbrieffeldern im ACP
+* Ausfüllen der Felder im UCP (speichern oder einreichen)
+* Export von Steckbriefen im Profil
+* Anzeige der Felder im Profil und Postbit (entweder gesammelt, oder einzeln)
+* Verwaltung der ausgefüllten Steckbriefe im ACP
+* WoB im Thread erteilen und in Gruppe einteilen
+* Optional bei WoB automatische Antwort
+* Optional durchsuchen/filtern der Mitgliederliste nach den ausgefüllten Feldern
+
+**Einstellungen ACP**
+* Bewerbergruppe
+* Steckbrief Frist
+* Korrektur Frist
+* Fristverlängerung (Tage)
+* Fristverlängerung (Häufigkeit)
+* Exportfunktion
+* Area für die Steckbriefe
+* Steckbriefthread (Vorlage)
+* Charakter ein Gesuch? 
+* Charakter betrifft andere?
+* Art der Benachrichtigung
+* Moderatoren Gruppen
+* Anzeige im Profil
+* Anzeige im Postbit
+* Anzeige in der Memberlist
+* Antworttext WoB 
+* Antworttext WoB Inhalt
+* Sollen Felder durchsuchbar sein (Mitgliederliste)
+
+**Templates**
+* application_ucp_index
+* application_ucp_index_bit
+* application_ucp_mods
+* application_ucp_mods_bit
+* application_ucp_wobbutton
+* application_ucp_ucp_main
+* application_ucp_filtermemberlist
+
+**eingefügte Variablen**
+* index: {$application_ucp_index} (anzeige alert)
+* member_profile: {$aucp_fields} (anzeige Felder profil)
+* member_profile: {$exportbtn} (anzeige Export button)
+* showthread: {$give_wob} (wob form)
+* postbit: {$post['aucp_fields']} (anzeige Felder)
+* postbit_classic: {$post['aucp_fields']} (anzeige Felder)
+* memberlist: {$applicationfilter} (anzeige suchfelder) , {$filterjs} (Javascript für Suchvorschläge)
+
+**Links**
+* ACP Übersicht der Felder: boardadresse/admin/index.php?module=config-application_ucp
+* Feld erstellen: boardadresse/admin/index.php?module=config-application_ucp&action=application_ucp_add
+* Steckbriefe verwalten: boardadresse/admin/index.php?module=config-application_ucp&action=application_ucp_manageusers
+* UCP: boardadresse/usercp.php?action=application_ucp
+* Mod Übersicht: boardadresse/misc.php?action=aplication_mods
+
+ 			
+
