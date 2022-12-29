@@ -7,3 +7,9 @@
 <img width="1184" alt="ACP-Einstellungen2" src="https://user-images.githubusercontent.com/47885564/209965033-dfc9c37f-3c25-4a44-a675-d8fb8d3a3050.png">
 
 # ACP Steckbrief Verwaltung
+<img width="1353" alt="ACP-Verwaltung1" src="https://user-images.githubusercontent.com/47885564/209965456-0e622321-082d-4b1f-851b-2dde8c7dcb33.png">
+
+<img width="1188" alt="ACP-Verwaltung2" src="https://user-images.githubusercontent.com/47885564/209965467-8886071e-8f84-4abb-b73f-1bac209d8b34.png">
+
+<img width="200" alt="ACP-add-typ" src="https://user-images.githubusercontent.com/47885564/209965476-ef4ac101-e9a6-48d9-9ae4-399bc2de5f19.png">
+<img width="499" alt="ACP-dep" src="https://user-images.githubusercontent.com/47885564/209965486-b92f415b-4a00-427d-b81d-a1abf61cb1aa.png">
