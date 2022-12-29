@@ -18,7 +18,7 @@ Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckb
 * Optional bei WoB automatische Antwort
 * Optional durchsuchen/filtern der Mitgliederliste nach den ausgefüllten Feldern
 
-**Einstellungen ACP**
+## **Einstellungen ACP**
 * Bewerbergruppe
 * Steckbrief Frist
 * Korrektur Frist
@@ -38,7 +38,7 @@ Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckb
 * Antworttext WoB Inhalt
 * Sollen Felder durchsuchbar sein (Mitgliederliste)
 
-**Templates**
+## **Templates**
 * application_ucp_index
 * application_ucp_index_bit
 * application_ucp_mods
@@ -47,7 +47,7 @@ Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckb
 * application_ucp_ucp_main
 * application_ucp_filtermemberlist
 
-**eingefügte Variablen**
+## **eingefügte Variablen**
 * index: {$application_ucp_index} (anzeige alert)
 * member_profile: {$aucp_fields} (anzeige Felder profil)
 * member_profile: {$exportbtn} (anzeige Export button)
@@ -56,7 +56,7 @@ Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckb
 * postbit_classic: {$post['aucp_fields']} (anzeige Felder)
 * memberlist: {$applicationfilter} (anzeige suchfelder) , {$filterjs} (Javascript für Suchvorschläge)
 
-**Links**
+## **Links**
 * ACP Übersicht der Felder: boardadresse/admin/index.php?module=config-application_ucp
 * Feld erstellen: boardadresse/admin/index.php?module=config-application_ucp&action=application_ucp_add
 * Steckbriefe verwalten: boardadresse/admin/index.php?module=config-application_ucp&action=application_ucp_manageusers
