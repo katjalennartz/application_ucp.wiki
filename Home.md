@@ -47,6 +47,18 @@ Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckb
 * application_ucp_wobbutton
 * application_ucp_ucp_main
 * application_ucp_filtermemberlist
+* application_ucp_filtermemberlist_bit
+* application_ucp_filtermemberlist_selectbit
+* application_ucp_infos
+
+## **Stylesheet**
+* application_ucp.css
+
+## **Datenbank**
+neue Tabellen: 
+* mybb_application_ucp_fields (die angelegten Felder)
+* mybb_application_ucp_management (verwaltung für Steckbriefannahme)
+* mybb_application_ucp_userfields (die ausgefüllten Daten der User)
 
 ## **eingefügte Variablen**
 * index: {$application_ucp_index} (anzeige alert)
