@@ -4,7 +4,9 @@ Hier findet ihr einige Erklärungen und auch die Beschreibung für komplexere Ä
 # Beschreibung
 Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckbrief anzulegen. Diese werden in einem gesonderten Bereich im UCP angezeigt und können hier bearbeitet werden. Das Mitglied kann den Steckbrief bearbeiten und speichern und schließlich als fertig markieren und einreichen. Es wird automatisch ein Thread in der Steckbriefarea erstellt.       
 
-**version: 1.0** 
+**version: 1.0.1**  
+(last update 8.1.2023)		
+**->Update Script durchführen aus dem root verzeichnis, es gibt neue Felder in der Datenbank!** 
 
 **geplante Features:** Automatische Listen - evt. als Add On Plugin
 
