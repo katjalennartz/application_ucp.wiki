@@ -4,15 +4,18 @@ Hier findet ihr einige Erklärungen und auch die Beschreibung für komplexere Ä
 # Beschreibung
 Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckbrief anzulegen. Diese werden in einem gesonderten Bereich im UCP angezeigt und können hier bearbeitet werden. Das Mitglied kann den Steckbrief bearbeiten und speichern und schließlich als fertig markieren und einreichen. Es wird automatisch ein Thread in der Steckbriefarea erstellt.       
 
-**version: 1.0.1**  
-(last update 8.1.2023)		
-**->Update Script durchführen aus dem root verzeichnis, es gibt neue Felder in der Datenbank!** 
+**version: 1.1.2**  
+(last update 3.5.2023)		
+**->Update Script durchführen aus dem root verzeichnis, es gibt neue Felder in der Datenbank und eine neue Einstellung!** 
 
-**geplante Features:** Automatische Listen - evt. als Add On Plugin
+**geplante Features:** 
+- Automatische Listen - evt. als Add On Plugin
+- Aufspaltung im ACP
 
 **RPG Steckbriefsystem für MyBB.**
 * Erstellen von Steckbrieffeldern im ACP
 * Ausfüllen der Felder im UCP (speichern oder einreichen)
+* Angeben einer Triggerwarnung (im ACP einstellen)
 * Export von Steckbriefen im Profil
 * Anzeige der Felder im Profil und Postbit (entweder gesammelt, oder einzeln)
 * Verwaltung der ausgefüllten Steckbriefe im ACP
@@ -39,6 +42,7 @@ Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckb
 * Antworttext WoB 
 * Antworttext WoB Inhalt
 * Sollen Felder durchsuchbar sein (Mitgliederliste)
+* Soll eine Triggerwarnung fürs Profil möglich sein?
 
 
 ## **Templates**
@@ -52,6 +56,7 @@ Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckb
 * application_ucp_filtermemberlist_bit
 * application_ucp_filtermemberlist_selectbit
 * application_ucp_infos
+* application_ucp_profile_trigger
 
 ## **Stylesheet**
 * application_ucp.css
@@ -66,6 +71,7 @@ neue Tabellen:
 * index: {$application_ucp_index} (anzeige alert)
 * member_profile: {$aucp_fields} (anzeige Felder profil)
 * member_profile: {$exportbtn} (anzeige Export button)
+* member_profile: {$application_ucp_profile_trigger} (anzeige trigger warnung)
 * showthread: {$give_wob} (wob form)
 * postbit: {$post['aucp_fields']} (anzeige Felder)
 * postbit_classic: {$post['aucp_fields']} (anzeige Felder)
