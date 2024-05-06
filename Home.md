@@ -4,15 +4,13 @@ Hier findet ihr einige Erklärungen und auch die Beschreibung für komplexere Ä
 # Beschreibung
 Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckbrief anzulegen. Diese werden in einem gesonderten Bereich im UCP angezeigt und können hier bearbeitet werden. Das Mitglied kann den Steckbrief bearbeiten und speichern und schließlich als fertig markieren und einreichen. Es wird automatisch ein Thread in der Steckbriefarea erstellt.       
 
-**version: 1.1.2** (last update 3.5.2023)    	
+**version: 1.1.3** (last update 6.5.2023)    	
 	
-**->Update Script durchführen aus dem root verzeichnis, es gibt neue Felder in der Datenbank und eine neue Einstellung!** 
+**-> Update Script durchführen aus dem root verzeichnis, es gibt neue Felder in der Datenbank und eine neue Einstellung!** 
 
 **geplante Features:** 
 - Automatische Listen - evt. als Add On Plugin
-- Aufspaltung im ACP
-- Paginierung ACP
-- Nach user Suchen im ACP
+- Aufspaltung im UCP
 - Bewerberchecklist
 
 **RPG Steckbriefsystem für MyBB.**
@@ -46,6 +44,8 @@ Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckb
 * Antworttext WoB Inhalt
 * Sollen Felder durchsuchbar sein (Mitgliederliste)
 * Soll eine Triggerwarnung fürs Profil möglich sein?
+* Paginierung ACP für Userlist
+* Paginierung ACP für Feldliste
 
 
 ## **Templates**
