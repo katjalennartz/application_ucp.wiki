@@ -1,1 +1,1 @@
-[Supportthread SG](https://storming-gates.de/showthread.php?tid=1030089) - Direkter Kontakt auch über Discord: risuena
+[Supportthread SG](https://storming-gates.de/showthread.php?tid=1039945) - Direkter Kontakt auch über Discord: risuena
