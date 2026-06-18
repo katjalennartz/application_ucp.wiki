@@ -10,7 +10,6 @@ Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckb
 
 **geplante Features:** 
 - Automatische Listen - evt. als Add On Plugin
-- Aufspaltung im UCP
 - Bewerberchecklist
 
 **RPG Steckbriefsystem für MyBB.**
