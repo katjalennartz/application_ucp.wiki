@@ -21,8 +21,11 @@ Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckb
 * Anzeige der Felder im Profil und Postbit (entweder gesammelt, oder einzeln)
 * Verwaltung der ausgefüllten Steckbriefe im ACP
 * WoB im Thread erteilen und in Gruppe einteilen
-* Optional bei WoB automatische Antwort
-* Optional durchsuchen/filtern der Mitgliederliste nach den ausgefüllten Feldern
+* WoB über Übersichtsseite verteilen
+* Optional: bei WoB automatische Antwort im Thread
+* Optional: durchsuchen/filtern der Mitgliederliste nach den ausgefüllten Feldern
+* Optional: Zwischen Wob vergeben (Zweigeteilter Bewerbungsprozess) 
+* Optional: Nachricht im Discord, wenn WoB gegeben wurde
 
 ## **Einstellungen ACP**
 * Bewerbergruppe
