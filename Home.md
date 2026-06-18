@@ -46,20 +46,33 @@ Das Plugin ermöglicht es, unabhängig von Profilfeldern, Felder für den Steckb
 * Soll eine Triggerwarnung fürs Profil möglich sein?
 * Paginierung ACP für Userlist
 * Paginierung ACP für Feldliste
+* Aufspaltung/Kategorien
+* Aufspaltung - Tabs
+* Defaultname Kategorie
+* Zwischen WoB
+* Logo für PDFs
+* Discord Webhook
 
 
 ## **Templates**
-* application_ucp_index
-* application_ucp_index_bit
-* application_ucp_mods
-* application_ucp_mods_bit
-* application_ucp_wobbutton
-* application_ucp_ucp_main
+
+* application_showthread_modbutton
+* application_ucp_field_dynamic_popup
 * application_ucp_filtermemberlist
 * application_ucp_filtermemberlist_bit
 * application_ucp_filtermemberlist_selectbit
+* application_ucp_index
+* application_ucp_index_bit
+* application_ucp_index_modbit
 * application_ucp_infos
+* application_ucp_mods
+* application_ucp_mods_bit
+* application_ucp_mods_bit_wobform
+* application_ucp_mods_prewob
 * application_ucp_profile_trigger
+* application_ucp_ucp_main 
+* application_ucp_wobbutton
+
 
 ## **Stylesheet**
 * application_ucp.css
